@@ -1,0 +1,13 @@
+{
+  "name": "online-bookstore-microservices",
+  "version": "1.0.0",
+  "description": "Online Bookstore Microservices Architecture - IT4020 Assignment 2",
+  "scripts": {
+    "start:gateway": "cd api-gateway && npm start",
+    "start:books": "cd services/book-service && npm start",
+    "start:customers": "cd services/customer-service && npm start",
+    "start:orders": "cd services/order-service && npm start",
+    "start:inventory": "cd services/inventory-service && npm start",
+    "install:all": "cd api-gateway && npm install && cd ../services/book-service && npm install && cd ../customer-service && npm install && cd ../order-service && npm install && cd ../inventory-service && npm install"
+  }
+}
